@@ -8,6 +8,7 @@
 
 | 简报 | 语言 | 文件 |
 |---|---|---|
+| China life & health insurance: critical illness opportunities | English | `docs/briefs/china-life-health-reinsurance.pdf` |
 | China semiconductor equipment outlook | English | `docs/briefs/china-semiconductor-equipment.pdf` |
 | 中国HPV疫苗：准入变化重塑渠道 | 中文 | `docs/briefs/china-hpv-vaccine-market-access.pdf` |
 | 中国车载显示：OLED增量与商业化约束 | 中文 | `docs/briefs/china-automotive-oled-display.pdf` |
