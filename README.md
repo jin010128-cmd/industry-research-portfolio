@@ -15,6 +15,7 @@
 
 ## 深度研究项目
 
+- [新能源电力现货价格预测与交易策略回测](https://github.com/jin010128-cmd/power-market-research)
 - 现代摩比斯企业分析与估值（韩语，`docs/briefs/hyundai-mobis-valuation.pdf`）
 - [中韩工业机器人海外市场研究](https://github.com/jin010128-cmd/industrial-robotics-market-research)
 - [中国新能源汽车座舱与座椅市场研究](https://github.com/jin010128-cmd/nev-seat-market-insights)
